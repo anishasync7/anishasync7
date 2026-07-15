@@ -1,28 +1,66 @@
 <div align="center">
 
-<img width="70%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6C63FF,50:A855F7,100:EC4899&text=ANISHA%20RANJAN&fontAlign=50&fontAlignY=40&fontSize=55&fontColor=ffffff&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=120&color=gradient&customColorList=12,20,24&text=ANISHA%20RANJAN&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=TECH%20ENTHUSIAST%20&descSize=18&descAlignY=68&animation=fadeIn"/>
+<br><br>
+<h2>
+Building products with clean code, modern design & real-world impact.
+</h2>
+<p>
+<b>Java</b> • <b>React</b> • <b>Node.js</b> • <b>MongoDB</b> • <b>AI</b>
+</p>
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&width=800&lines=Computer+Science+Student;Learning+DSA+%7C+Backend+%7C+AI;Building+Cool+Projects;Quiet+Mind.+Loud+Commits." />
+<a href="https://github.com/anishasync7">
+<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://komarev.com/ghpvc/?username=anishasync7&label=PROFILE+VIEWS&color=8A2BE2&style=for-the-badge"/>
+<a href="https://www.linkedin.com/in/anisha-ranjan-57327b31a/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:anisharanjn7777@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+<br><br>
+
+![](https://komarev.com/ghpvc/?username=anishasync7&style=for-the-badge&color=6C63FF)
 
 </div>
 
 ---
 
-# 💜 About Me
+# 👋 Hey, I'm Anisha
 
-<img align="right" width="350" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif"/>
+```java
+public class Developer {
 
-```yaml
-Name:        Anisha Ranjan
-Education:   B.Tech CSE
-Currently:   Learning DSA & Backend
-Interest:    AI • Open Source • Web Development
-Motto:       "Build. Learn. Repeat."
+    String role = "Full Stack Developer";
+
+    String education = "B.Tech CSE";
+
+    String currentProject = "HuddleHub";
+
+    String[] tech = {
+        "Java",
+        "React",
+        "Node.js",
+        "MongoDB"
+    };
+
+    String goal =
+        "Building impactful software.";
+
+}
 ```
 
-<br>
+---
+
+## 💫 About Me
+
+I enjoy transforming ideas into interactive web experiences with a strong focus on clean UI, scalable backend development, and practical problem-solving.
+
+Currently, I'm sharpening my **Java DSA**, exploring **Backend Development**, and building projects that strengthen my skills as a Full Stack Developer.
 
 ---
 
@@ -30,64 +68,145 @@ Motto:       "Build. Learn. Repeat."
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,c,python,js,nodejs,express,mysql,mongodb,git,github,vscode,linux,figma"/>
+<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql,html,css,git,github,vscode,postman,vite"/>
 
 </p>
 
 ---
 
-# 📊 GitHub Stats
+# 🚀 Developer Dashboard
 
-<p align="center">
+```text
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=anishasync7&show_icons=true&theme=tokyonight&hide_border=true"/>
+💻 Role
+Full Stack Developer
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com?user=anishasync7&theme=tokyonight&hide_border=true"/>
+🚀 Building
+HuddleHub
 
-</p>
+📚 Learning
+Backend • Java DSA • AI
 
-<p align="center">
+🎯 Goal
+Software Engineer
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anishasync7&layout=compact&theme=tokyonight&hide_border=true"/>
+☕ Motto
+Code • Learn • Improve
 
-</p>
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
 
 ---
 
-# 🌐 Connect
+# 🌱 Current Focus
 
-<p align="center">
+- 🚀 Building production-ready Full Stack applications
+- ☕ Mastering Java & Data Structures
+- 🌐 Backend with Node.js & Express
+- 🤖 AI Integration using Gemini API
+- 📚 Consistent learning & project building
 
-<a href="YOUR_LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+---
+
+# 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+## 🚀 HuddleHub
+
+### Real-Time Collaboration Platform
+
+A modern collaboration platform designed to simplify communication, teamwork and project management inside one unified workspace.
+
+### Highlights
+
+- 🔐 Secure Authentication
+- 💬 Real-Time Messaging
+- 👥 Team Collaboration
+- 📂 Project Management
+- 📱 Responsive UI
+- ⚡ Scalable Backend
+
+**Tech Stack**
+
+`React` `Node.js` `Express` `MongoDB` `Socket.IO`
+
+<a href="YOUR_HUDDLEHUB_REPO">
+<img src="https://img.shields.io/badge/View_Project-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="Anisha_ranjan07">
-<img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/leetcode.svg" width="48"/>
+</td>
+
+<td width="50%">
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="180"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🏆 Achievements
+
+✨ Building Full Stack applications with modern technologies
+
+💻 Consistently solving Java DSA problems
+
+🚀 Developing AI-powered web applications
+
+🌱 Passionate about learning and improving every day
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anishasync7
+&bg_color=0d1117&color=ffffff&line=00F5A0&point=FFD166&area=true&hide_border=true"/>
+
+</p>
+
+---
+
+# 💡 Quote
+
+<div align="center">
+
+> **"Great software isn't built in a day — it's built through consistency, curiosity, and continuous improvement."**
+
+</div>
+
+---
+
+# 🌍 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/anishasync7">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/anisha-ranjan-57327b31a/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:anisharanjan7777@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
-</p>
+</div>
 
 ---
 
 <div align="center">
 
-```cpp
-while(alive)
-{
-    Learn();
-    Build();
-    Commit();
-    Repeat();
-}
-```
+### ⭐ Thanks for visiting my profile!
 
-### ⚡ "Code first. Explain later."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:6C63FF,50:A855F7,100:EC4899"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00F5A0,50:00D9FF,100:FFD166"/>
 
 </div>
